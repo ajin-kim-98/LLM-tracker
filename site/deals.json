@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:53:13.654200+00:00",
+  "updated_at": "2026-11-29T04:36:28.288574+00:00",
   "keywords": [
     "유니클로",
     "노스페이스",
@@ -629,6 +629,19 @@
       "shop": null,
       "kind": "news",
       "published_at": "2026-11-22T06:27:59+00:00",
+      "price": "6900원",
+      "discount": null,
+      "keywords": [
+        "무신사"
+      ]
+    },
+    {
+      "title": "SKT도 블프 할인전 참전…'에어' 요금제 무신사서 월 6900원부터",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vVjBxRHhVRHp3NU5OWE9TNjdfLXZHTVN2dzJFYkNuSTNiMTd5bEx1dldqcUllSUUyMS12bG85aEpBQ3lqUDM0VHZCbVNXZ21xQjdkckNQYm11OWNO?oc=5",
+      "source": "Google 뉴스 · 부산파이낸셜뉴스",
+      "shop": null,
+      "kind": "news",
+      "published_at": "2026-11-22T04:37:00+00:00",
       "price": "6900원",
       "discount": null,
       "keywords": [
