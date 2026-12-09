@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:01:26.599847+00:00",
+  "updated_at": "2026-12-09T01:17:21.507710+00:00",
   "keywords": [
     "유니클로",
     "노스페이스",
@@ -7,6 +7,19 @@
     "패딩"
   ],
   "items": [
+    {
+      "title": "경량 패딩부터 캐시미어 니트까지 ‘반값’···‘슈퍼세일’ 열린다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JWU5OdUd3MWtsaWdLMGlvMDZUNXBDamMtOXYyQ29tWHZ3dXdPRlN6SzF4TlVrdE95QVdkQWF0YUhlMEhSellNVllPV2dadkJiV29Pc2ZFSHI3ZkdIaHE2LWtsOExWS1VyN09zTUhRTkrSAXRBVV95cUxPQzhXYml1VVBHNnpDRkVGLW13YVdEQWp0b0tUUmpOaGM2bldYdjZzVktJWDdrblNEQkxsVlcyMDBDdkFkSExkaGtEMEQ0NzM4WHZEeDdDekVBQzh1Q3VVazI1Qkpfb2M4SGctOVF4THV3U2J0SA?oc=5",
+      "source": "Google 뉴스 · 이뉴스투데이",
+      "shop": null,
+      "kind": "news",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "price": null,
+      "discount": null,
+      "keywords": [
+        "패딩"
+      ]
+    },
     {
       "title": "[지마켓] 지오다노 073925 볼패딩 푸파 (29,640원/무료)",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755024",
@@ -569,32 +582,6 @@
         "무신사",
         "패딩"
       ]
-    },
-    {
-      "title": "'한국 넘어 일본까지 터졌다' 무신사 슈퍼세일 역대급 흥행…'10조 IPO' 청신호",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oS2xTSjV1cmljUkhSQ19fbzdXclpmRTNBOWhtODR2eGoxYlltZzlmSUxIMGZCdVE2VFpFRGNEcU96TXd0a2h4Y3U5R2k3WHlTV3RabEdmRWE0ejdTTnR6dHBTVU1mZ9IBakFVX3lxTE9nUGNndWdpanU3NThRRDFWeWZFbUtlWDEyUDlJZnpDaTdTb1NhNXVPTHlGeVdvbExrT2FiQ0F2VVRlTGRkcW5zTnFRY2trU1ltUG41cFB0M05DNVhiaXhfeVRaeDVlRWZ5ZXc?oc=5",
-      "source": "Google 뉴스 · 테크M",
-      "shop": null,
-      "kind": "news",
-      "published_at": "2026-11-25T01:14:38+00:00",
-      "price": null,
-      "discount": null,
-      "keywords": [
-        "무신사"
-      ]
-    },
-    {
-      "title": "블프에 통신요금도 세일…SKT 에어, 무신사 '무진장'서 특가 선보여",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42akRPSUlkcGZNc0dXLS1palFmWWJ5b2ZlSVZNTTlOMHlZLXhURkR5UmJVNEh1RkZXR29YTDlPTHN1U2JJSGtJX24zam9aYVVycWNfX0FaSGQ2NW04V2c?oc=5",
-      "source": "Google 뉴스 · 페어뉴스",
-      "shop": null,
-      "kind": "news",
-      "published_at": "2026-11-25T00:37:47+00:00",
-      "price": null,
-      "keywords": [
-        "무신사"
-      ],
-      "discount": null
     }
   ]
 }
