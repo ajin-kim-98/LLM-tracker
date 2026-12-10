@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:05:23.016364+00:00",
+  "updated_at": "2026-12-10T19:34:37.843772+00:00",
   "keywords": [
     "유니클로",
     "노스페이스",
@@ -7,6 +7,45 @@
     "패딩"
   ],
   "items": [
+    {
+      "title": "겨울 패딩 최대 80% 할인…롯데백화점 대전점 11일부터 할인전",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tZVhxQmlfZkdpMUpRSENHenZscG5CVmEyWlJKeENqRHVMZlczX09JRVo2THNIRzlXNW04MjVTTHlWajZucmlEME9RT2JLRU0tbGxPY1J5ZUpoY2F5cDRPcg?oc=5",
+      "source": "Google 뉴스 · 뉴스1",
+      "shop": null,
+      "kind": "news",
+      "published_at": "2026-12-10T06:43:26+00:00",
+      "price": null,
+      "discount": "최대 80%",
+      "keywords": [
+        "패딩"
+      ]
+    },
+    {
+      "title": "유니클로 감사제서 2만원 할인 판매한 캐시미어 스카프… 일본 정가보다 1만원 비싸",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wRXVUVTg1WlFKbUFQYmtOYzFodE05X0hrSk80cXBaeTlmNFI5UmIxb3dyRDZyaWViODFjRGU3dDB4VFJDWXUwd0tsWG9wV3BYaWhFTUhaYlNXU3Zvb0tqR3QxZTZ4MUkzRkpuM2N1dw?oc=5",
+      "source": "Google 뉴스 · 이코리아",
+      "shop": null,
+      "kind": "news",
+      "published_at": "2026-12-10T06:34:09+00:00",
+      "price": "2만원",
+      "discount": null,
+      "keywords": [
+        "유니클로"
+      ]
+    },
+    {
+      "title": "[유통 레이더] 무신사·여기어때·우아한형제들, 연말 혜택 확대…조던 발매·베이징 할인·롯데슈퍼 입점",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15eGFjdUJjekRoRjlacWcxelgwbU5UeEhoWnAwVlBqUXVDSE91NzA3ZzRfMjBnZGNQVzVDOGRUWVdJR3cxWVd1ZnlPM0d2REQzbDhncg?oc=5",
+      "source": "Google 뉴스 · 더밸류뉴스",
+      "shop": null,
+      "kind": "news",
+      "published_at": "2026-12-10T04:46:48+00:00",
+      "price": null,
+      "discount": null,
+      "keywords": [
+        "무신사"
+      ]
+    },
     {
       "title": "[지마켓] 토트넘 패딩/아우터/자켓/맨투맨/후드/팬츠/가방 외 (9,040원~/무료)",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755455",
@@ -541,98 +580,6 @@
       "discount": null,
       "keywords": [
         "무신사"
-      ]
-    },
-    {
-      "title": "유니클로 감사제 세일 기간 및 사은품 세일상품 총정리",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pbVJiRjRxV3plT29wV3pUNWRlZUZjdGQ5ZkU5U09ISlczNFJaTEk3ajBBYXZucG5XZW56ZlhOdHdfUEJmTjloQjhPWlg?oc=5",
-      "source": "Google 뉴스 · 네이트 판",
-      "shop": null,
-      "kind": "news",
-      "published_at": "2026-11-26T13:17:22+00:00",
-      "price": null,
-      "discount": null,
-      "keywords": [
-        "유니클로"
-      ]
-    },
-    {
-      "title": "[무신사] 엑스텐드 블랜더보틀 스트라다 인슐레이티드 710ml (블랙/화이트) (16,970원/무료)",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752113",
-      "source": "뽐뿌 핫딜",
-      "shop": "무신사",
-      "kind": "hotdeal",
-      "published_at": "2026-11-26T11:39:01+00:00",
-      "price": "16,970원",
-      "discount": null,
-      "keywords": [
-        "무신사"
-      ]
-    },
-    {
-      "title": "[무신사] 베리클로젯 키즈 기모 스코어 맨투맨 (15,810원/무배)",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752112",
-      "source": "뽐뿌 핫딜",
-      "shop": "무신사",
-      "kind": "hotdeal",
-      "published_at": "2026-11-26T11:36:58+00:00",
-      "price": "15,810원",
-      "discount": null,
-      "keywords": [
-        "무신사"
-      ]
-    },
-    {
-      "title": "[롯데온] 컬럼비아 남성 옴니히트 패딩 팬츠 (62,410원/무배)",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752107",
-      "source": "뽐뿌 핫딜",
-      "shop": "롯데온",
-      "kind": "hotdeal",
-      "published_at": "2026-11-26T11:23:10+00:00",
-      "price": "62,410원",
-      "discount": null,
-      "keywords": [
-        "패딩"
-      ]
-    },
-    {
-      "title": "[무신사] 에든버러클럽 소가죽 스톤워싱 드리즐러 자켓 (379,100원/무료)",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752097",
-      "source": "뽐뿌 핫딜",
-      "shop": "무신사",
-      "kind": "hotdeal",
-      "published_at": "2026-11-26T10:59:02+00:00",
-      "price": "379,100원",
-      "keywords": [
-        "무신사"
-      ],
-      "discount": null
-    },
-    {
-      "title": "[무신사] 아르보 헨리넥 니트 6colors (19,800원/무료)",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752096",
-      "source": "뽐뿌 핫딜",
-      "shop": "무신사",
-      "kind": "hotdeal",
-      "published_at": "2026-11-26T10:58:00+00:00",
-      "price": "19,800원",
-      "keywords": [
-        "무신사"
-      ],
-      "discount": null
-    },
-    {
-      "title": "단독부터 이너까지! 무신사 블프 특가로 만나는 '경량 패딩' 7",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FWVpTU0hncmJmcGF4S1M1Z1R4OURNUFRmRUFUM3BZNW5hb1cwMkxRLU1iTHBuRTlDamJZTmNKT3RyODNHYy1UdVBlVWxiM3ptcFd3QnpJRUhwZw?oc=5",
-      "source": "Google 뉴스 · 에스콰이어 코리아",
-      "shop": null,
-      "kind": "news",
-      "published_at": "2026-11-26T08:30:35+00:00",
-      "price": null,
-      "discount": null,
-      "keywords": [
-        "무신사",
-        "패딩"
       ]
     }
   ]
