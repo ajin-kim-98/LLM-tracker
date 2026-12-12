@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:57:51.741876+00:00",
+  "updated_at": "2026-12-12T17:43:08.801418+00:00",
   "keywords": [
     "유니클로",
     "노스페이스",
@@ -16,6 +16,19 @@
       "published_at": "2026-12-11T09:14:22+00:00",
       "price": "9,900원",
       "discount": null,
+      "keywords": [
+        "무신사"
+      ]
+    },
+    {
+      "title": "무신사 라운드랩 겨울 보습 기획전, 24일까지 최대 59% 할인 | is보험 토크",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91OVlIbm1hc3dRM2JUMjlzZHFCVVkzUkVpOE44M0EwVE95VlpzTERNa0c0MmhJRERuRktOTzdudnZRRUVnWWxHZUtpLXNIVHpuVUlRUXZEV0JKRGhFdkQxUzRn?oc=5",
+      "source": "Google 뉴스 · 이즈보험",
+      "shop": null,
+      "kind": "news",
+      "published_at": "2026-12-11T06:05:16+00:00",
+      "price": null,
+      "discount": "최대 59%",
       "keywords": [
         "무신사"
       ]
@@ -434,19 +447,6 @@
       "published_at": "2026-11-29T07:49:25+00:00",
       "price": null,
       "discount": "최대 80%",
-      "keywords": [
-        "무신사"
-      ]
-    },
-    {
-      "title": "[무신사] 에스트라 아토베리어365 크림 80ml 3개 (55,430원/무료)",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=752540",
-      "source": "뽐뿌 핫딜",
-      "shop": "무신사",
-      "kind": "hotdeal",
-      "published_at": "2026-11-28T10:11:20+00:00",
-      "price": "55,430원",
-      "discount": null,
       "keywords": [
         "무신사"
       ]
