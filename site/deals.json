@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:40:42.259075+00:00",
+  "updated_at": "2026-12-16T22:22:00.401467+00:00",
   "keywords": [
     "유니클로",
     "노스페이스",
@@ -118,6 +118,19 @@
       "shop": null,
       "kind": "news",
       "published_at": "2026-12-14T00:25:20+00:00",
+      "price": null,
+      "discount": "최대 80%",
+      "keywords": [
+        "무신사"
+      ]
+    },
+    {
+      "title": "무신사 뷰티, 오늘(14일)부터 2만개 상품 최대 80% 할인",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mVGcxd3FIS3ZOaDFvaTNpSktFbFR4Q280Z0d4SmJwam92U3BIUUxXd3ZXWFVXT2cyaGFkWi1uR2ltdUc3VTdZTzU2ejlRTG9HYjB6M1NLU1BlQUQ4MWVjcnNIcTBESVlNeTRwVzM3Mmg?oc=5",
+      "source": "Google 뉴스 · Fashion Insight",
+      "shop": null,
+      "kind": "news",
+      "published_at": "2026-12-14T00:18:18+00:00",
       "price": null,
       "discount": "최대 80%",
       "keywords": [
@@ -433,19 +446,6 @@
       "published_at": "2026-12-03T06:08:05+00:00",
       "price": null,
       "discount": null,
-      "keywords": [
-        "무신사"
-      ]
-    },
-    {
-      "title": "무신사, '킥스 파르나스몰점' 4일 오픈...최대 84% 할인",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BQ0M3aTBuSjlqZDRQS2RzSXpSRDg5S3ZGMmdBekZsRjU3UzBXLXpHWTBEQVlNTXo2eThOc1JQY2pqVXBjSlNudVZzN1RsZGNQUjl0Ri0waVhvT1FZTzVwdXdJLXJxdw?oc=5",
-      "source": "Google 뉴스 · 싱글리스트",
-      "shop": null,
-      "kind": "news",
-      "published_at": "2026-12-02T22:20:21+00:00",
-      "price": null,
-      "discount": "최대 84%",
       "keywords": [
         "무신사"
       ]
