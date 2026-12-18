@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:45:08.978719+00:00",
+  "updated_at": "2026-12-18T15:23:13.703351+00:00",
   "keywords": [
     "유니클로",
     "노스페이스",
@@ -7,6 +7,19 @@
     "패딩"
   ],
   "items": [
+    {
+      "title": "[지마켓] 슈펜 패딩 숏부츠 (6,740원/무배)",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757541",
+      "source": "뽐뿌 핫딜",
+      "shop": "지마켓",
+      "kind": "hotdeal",
+      "published_at": "2026-12-18T15:09:29+00:00",
+      "price": "6,740원",
+      "discount": null,
+      "keywords": [
+        "패딩"
+      ]
+    },
     {
       "title": "[무신사] 게스 남성 MBL 세미와이드 데님 NQ3DE102 (39,600원/무료)",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757382",
@@ -760,19 +773,6 @@
       "discount": null,
       "keywords": [
         "유니클로",
-        "패딩"
-      ]
-    },
-    {
-      "title": "[신세계몰] 아이더 26FW 블론디 2.6 겨울 남녀공용 롱패딩 (158,600원/무료)",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754118",
-      "source": "뽐뿌 핫딜",
-      "shop": "신세계몰",
-      "kind": "hotdeal",
-      "published_at": "2026-12-04T09:42:12+00:00",
-      "price": "158,600원",
-      "discount": null,
-      "keywords": [
         "패딩"
       ]
     }
